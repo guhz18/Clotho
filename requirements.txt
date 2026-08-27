@@ -1,0 +1,6 @@
+numpy>=1.21
+scipy>=1.7
+matplotlib>=3.4
+sympy>=1.9
+PyQt5>=5.15
+customtkinter>=5.2
